@@ -1,20 +1,22 @@
 # Images
 
-Drop your hero image and product photos in this folder. The site currently
-uses CSS placeholder gradients instead of real photos — swap them in
-`index.html` once your files are here.
+Photos used across the site:
 
-The HTML/CSS comments point at these filenames:
+- `piece_for_sale0.jpeg` — used as both the homepage hero image and the
+  first Shop item's photo.
+- `piece_for_sale1.jpeg`, `piece_for_sale2.jpeg`, `piece_for_sale4.jpeg` —
+  the other three Shop items' photos.
+- `comission_example_underway.jpeg` — a "piece underway" photo shown on
+  the Commission page.
 
-- `images/hero.jpg` — the wide banner image at the top of the page
-  (referenced in the `.hero-img` CSS comment; currently a gradient).
-- `images/piece-1.jpg` — first shop item's photo (each `.thumb` in the shop
-  grid is currently a plain gray placeholder; add `piece-2.jpg`,
-  `piece-3.jpg`, etc. for the other pieces and give them matching names).
-- `images/share-image.jpg` — the social preview image used in the
-  Open Graph, Twitter card, and JSON-LD tags in `<head>` (shown when the
-  page link is shared on social media/messaging apps).
+All of the above are already wired into `index.html`/`commission.html` —
+swap the file to replace a photo, but keep the filename the same (or
+update the matching `url(...)` reference in the relevant HTML file if you
+rename it).
 
-None of these are wired up as real `<img>`/`background` URLs yet — the
-comments in `index.html` show exactly which line to uncomment/edit once
-the corresponding file is in this folder.
+Still unused, kept here in case you want them for something later:
+`33f00e07-7be6-4554-93f9-c911f04ef132.jpeg`,
+`9ddd8b14-15f9-48b5-922e-1a79c28f45a7.jpeg`.
+
+Add new pieces here as you make them — Archive page photos (for sold
+work) and any future Shop items.

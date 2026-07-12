@@ -9,21 +9,21 @@
        These are the pieces Shopify/Squarespace do automatically.
        On GitHub Pages you own them by hand — do them once per page.
        ========================================================== -->
-  <title>STUDIO NAME — Handmade [Your Craft]</title>
+  <title>Wildform Designs — Handmade Stained Glass</title>
   <meta name="description" content="One clear sentence describing your studio and what you sell. This shows up under your title in Google, so make it count (aim for 140–160 characters)." />
   <link rel="canonical" href="https://yourdomain.com/" />
 
   <!-- Open Graph (controls how the link looks when shared on social) -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="STUDIO NAME" />
-  <meta property="og:title" content="STUDIO NAME — Handmade [Your Craft]" />
+  <meta property="og:site_name" content="Wildform Designs" />
+  <meta property="og:title" content="Wildform Designs — Handmade Stained Glass" />
   <meta property="og:description" content="One clear sentence describing your studio and what you sell." />
   <meta property="og:url" content="https://yourdomain.com/" />
   <meta property="og:image" content="https://yourdomain.com/images/share-image.jpg" />
 
   <!-- Twitter/X card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="STUDIO NAME — Handmade [Your Craft]" />
+  <meta name="twitter:title" content="Wildform Designs — Handmade Stained Glass" />
   <meta name="twitter:description" content="One clear sentence describing your studio and what you sell." />
   <meta name="twitter:image" content="https://yourdomain.com/images/share-image.jpg" />
 
@@ -33,22 +33,24 @@
   {
     "@context": "https://schema.org",
     "@type": "Store",
-    "name": "STUDIO NAME",
+    "name": "Wildform Designs",
     "description": "One clear sentence describing your studio and what you sell.",
     "url": "https://yourdomain.com/",
     "image": "https://yourdomain.com/images/share-image.jpg",
-    "sameAs": ["https://www.instagram.com/yourhandle/"]
+    "sameAs": ["https://www.instagram.com/wildform_designs/"]
   }
   </script>
 
   <style>
     /* ---- Design tokens ---------------------------------------- */
     :root {
-      --paper:  #fbfbf9;   /* gallery off-white, deliberately not cream */
+      --paper:  #FEFAE0;   /* warm cream */
       --ink:    #171614;   /* near-black */
       --muted:  #6f6c66;   /* captions, secondary text */
-      --line:   #e4e2dc;   /* hairline dividers */
-      --accent: #3a463f;   /* restrained deep green, used sparingly */
+      --line:   #FAEDCD;   /* hairline dividers */
+      --accent: #D4A373;   /* terracotta, used sparingly */
+      --thumb:  #CCD5AE;   /* sage placeholder for pieces without a photo yet */
+      --thumb-ink: #5b6350; /* placeholder text on --thumb */
       --space:  clamp(1.25rem, 4vw, 3rem);
     }
 
@@ -119,12 +121,7 @@
     .hero-img {
       width: 100%;
       aspect-ratio: 16 / 9;
-      /* REPLACE the gradient below with: background: url('images/hero.jpg') center/cover; */
-      background:
-        linear-gradient(135deg, #d9dcd4 0%, #c3c8bf 50%, #aab0a5 100%);
-      display: grid; place-items: center;
-      color: #55564f;
-      font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;
+      background: url('images/piece_for_sale0.jpeg') center/cover;
     }
 
     .statement {
@@ -170,10 +167,9 @@
     .card { display: flex; flex-direction: column; }
     .card .thumb {
       width: 100%; aspect-ratio: 4 / 5;
-      /* REPLACE with: background: url('images/piece-1.jpg') center/cover; */
-      background: #e8e7e1;
+      background: var(--thumb) center/cover;
       display: grid; place-items: center;
-      color: #a6a49c; font-size: 0.65rem; letter-spacing: 0.15em;
+      color: var(--thumb-ink); font-size: 0.65rem; letter-spacing: 0.15em;
       text-transform: uppercase;
     }
     .card h3 {
@@ -195,33 +191,6 @@
     }
     .buy:hover { background: var(--ink); color: var(--paper); }
 
-    /* ---- Email signup ----------------------------------------- */
-    .signup {
-      text-align: center;
-      padding: clamp(2.5rem, 6vw, 4.5rem) var(--space);
-      border-top: 1px solid var(--line);
-      max-width: 560px; margin: 0 auto;
-    }
-    .signup p {
-      text-transform: uppercase; letter-spacing: 0.08em;
-      font-size: 0.8rem; color: var(--muted); line-height: 1.8;
-      margin: 0 0 1.5rem;
-    }
-    /* Static sites can't process forms alone — point action at a free
-       form service like Formspree, then it just works. */
-    .signup form { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; }
-    .signup input {
-      flex: 1 1 240px; max-width: 320px;
-      padding: 0.75rem; border: 1px solid var(--line);
-      background: #fff; font: inherit;
-    }
-    .signup button {
-      padding: 0.75rem 1.4rem; border: 1px solid var(--ink);
-      background: var(--ink); color: var(--paper);
-      text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.7rem;
-      cursor: pointer;
-    }
-
     /* ---- Footer ----------------------------------------------- */
     footer {
       text-align: center;
@@ -240,25 +209,25 @@
 <body>
   <header>
     <div class="bar">
-      <a class="logo" href="/">Studio Name</a>
+      <a class="logo" href="index.html">Wildform Designs</a>
       <nav aria-label="Primary">
         <ul>
           <li><a href="#shop">Shop</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="commission.html">Commission</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li><a href="commission.html">Commission</a></li>
+          <li><a href="archive.html">Archive</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero image: swap the CSS gradient for your own photo -->
-    <div class="hero-img" role="img" aria-label="Studio hero image">Replace with hero image</div>
+    <div class="hero-img" role="img" aria-label="Wildform Designs stained glass hero image"></div>
 
     <div class="statement">
       <h1>A one- or two-line statement about who you are and what you make — bold, plain, and specific.</h1>
-      <p>New work is released in small batches through the year. No two pieces are alike. Join the list for updates.</p>
+      <p>[A secondary thing to say — one more line about your process, availability, or anything else worth noting up front.]</p>
     </div>
 
     <!-- ================= SHOP ================= -->
@@ -267,24 +236,31 @@
       <div class="grid">
 
         <article class="card">
-          <div class="thumb">Piece image</div>
+          <div class="thumb" style="background-image:url('images/piece_for_sale0.jpeg')"></div>
           <h3>Piece Title One</h3>
-          <p class="price">$180</p>
+          <p class="price">£1,000,000</p>
           <!-- Replace href with your Stripe Payment Link URL -->
           <a class="buy" href="https://buy.stripe.com/your-payment-link">Buy</a>
         </article>
 
         <article class="card">
-          <div class="thumb">Piece image</div>
+          <div class="thumb" style="background-image:url('images/piece_for_sale1.jpeg')"></div>
           <h3>Piece Title Two</h3>
-          <p class="price">$220</p>
+          <p class="price">£1,000,000</p>
           <a class="buy" href="https://buy.stripe.com/your-payment-link">Buy</a>
         </article>
 
         <article class="card">
-          <div class="thumb">Piece image</div>
+          <div class="thumb" style="background-image:url('images/piece_for_sale2.jpeg')"></div>
           <h3>Piece Title Three</h3>
-          <p class="price">$160</p>
+          <p class="price">£1,000,000</p>
+          <a class="buy" href="https://buy.stripe.com/your-payment-link">Buy</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background-image:url('images/piece_for_sale4.jpeg')"></div>
+          <h3>Piece Title Four</h3>
+          <p class="price">£1,000,000</p>
           <a class="buy" href="https://buy.stripe.com/your-payment-link">Buy</a>
         </article>
 
@@ -300,22 +276,12 @@
         on the page for Google to read.
       </p>
     </section>
-
-    <!-- ================= EMAIL SIGNUP ================= -->
-    <div class="signup" id="contact">
-      <p>Join the email list for new releases</p>
-      <!-- Point action at a free form service (e.g. Formspree) so a static
-           site can actually collect submissions. -->
-      <form action="https://formspree.io/f/your-form-id" method="POST">
-        <input type="email" name="email" placeholder="Email address" required aria-label="Email address" />
-        <button type="submit">Send</button>
-      </form>
-    </div>
   </main>
 
-  <footer>
-    <a href="https://www.instagram.com/yourhandle/">Instagram</a>
-    <a href="mailto:hello@yourdomain.com">Email</a>
+  <footer id="contact">
+    <a href="https://www.instagram.com/wildform_designs/">Instagram</a>
+    <a href="mailto:wildformdesigns@gmail.com">Email</a>
+    <a href="sms:+447891878376">Text</a>
   </footer>
 </body>
 </html>

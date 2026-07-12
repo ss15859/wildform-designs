@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Archive — Wildform Designs</title>
+  <meta name="description" content="Previously sold stained glass pieces from Wildform Designs." />
+
+  <style>
+    /* ---- Design tokens ---------------------------------------- */
+    :root {
+      --paper:  #FEFAE0;   /* warm cream */
+      --ink:    #171614;   /* near-black */
+      --muted:  #6f6c66;   /* captions, secondary text */
+      --line:   #FAEDCD;   /* hairline dividers */
+      --accent: #D4A373;   /* terracotta, used sparingly */
+      --thumb:  #CCD5AE;   /* sage placeholder for pieces without a photo yet */
+      --thumb-ink: #5b6350; /* placeholder text on --thumb */
+      --space:  clamp(1.25rem, 4vw, 3rem);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { animation: none !important; transition: none !important; }
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Helvetica Neue", Arial, system-ui, sans-serif;
+      font-weight: 400;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { color: inherit; }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* ---- Header / nav ----------------------------------------- */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem var(--space);
+      max-width: 1200px; margin: 0 auto;
+    }
+    .logo {
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav ul {
+      display: flex; flex-wrap: wrap; gap: clamp(0.9rem, 2.2vw, 2rem);
+      list-style: none; margin: 0; padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+      color: var(--muted);
+      padding-bottom: 2px;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    nav a:hover, nav a[aria-current="page"] { color: var(--ink); border-color: var(--ink); }
+
+    /* ---- Section scaffolding ---------------------------------- */
+    section { max-width: 1200px; margin: 0 auto; padding: 0 var(--space); }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.2em;
+      font-size: 0.7rem; color: var(--muted);
+      margin: 0 0 1.5rem;
+      padding-top: clamp(2.5rem, 6vw, 4.5rem);
+      border-top: 1px solid var(--line);
+    }
+    .page-intro {
+      max-width: 640px; color: var(--muted); line-height: 1.9;
+      padding-top: clamp(2.5rem, 6vw, 4.5rem);
+    }
+
+    /* ---- Grid --------------------------------------------------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: clamp(1.25rem, 3vw, 2.5rem);
+      margin: 1.5rem 0 clamp(2.5rem, 6vw, 4.5rem);
+    }
+    .card { display: flex; flex-direction: column; }
+    .card .thumb {
+      width: 100%; aspect-ratio: 4 / 5;
+      background: var(--thumb) center/cover;
+      display: grid; place-items: center;
+      color: var(--thumb-ink); font-size: 0.65rem; letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .card h3 {
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; margin: 1rem 0 0.35rem;
+    }
+
+    /* Sold tag — same footprint as a .buy button, but inert and muted. */
+    .sold {
+      display: inline-block; text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.14em; font-size: 0.7rem;
+      padding: 0.7rem 1rem;
+      border: 1px solid var(--line); color: var(--muted);
+      margin-top: auto;
+    }
+
+    /* ---- Footer ----------------------------------------------- */
+    footer {
+      text-align: center;
+      padding: 2.5rem var(--space) 3rem;
+      border-top: 1px solid var(--line);
+    }
+    footer a {
+      text-decoration: none; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.72rem;
+      margin: 0 0.75rem;
+    }
+    footer a:hover { color: var(--ink); }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="index.html">Wildform Designs</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html#shop">Shop</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="commission.html">Commission</a></li>
+          <li><a href="archive.html" aria-current="page">Archive</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="archive">
+      <p class="eyebrow">Previously Sold</p>
+      <p class="page-intro" style="padding-top:0;margin-bottom:2rem;">
+        A running record of past work — most pieces are one of a kind and won't be made again.
+      </p>
+      <div class="grid">
+
+        <article class="card">
+          <div class="thumb">Piece image</div>
+          <h3>Piece Title</h3>
+          <p class="sold">Sold</p>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Piece image</div>
+          <h3>Piece Title</h3>
+          <p class="sold">Sold</p>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Piece image</div>
+          <h3>Piece Title</h3>
+          <p class="sold">Sold</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.instagram.com/wildform_designs/">Instagram</a>
+    <a href="mailto:wildformdesigns@gmail.com">Email</a>
+    <a href="sms:+447891878376">Text</a>
+  </footer>
+</body>
+</html>

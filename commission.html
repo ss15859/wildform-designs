@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Commission — Wildform Designs</title>
+  <meta name="description" content="Commission a custom stained glass piece from Wildform Designs." />
+
+  <style>
+    /* ---- Design tokens ---------------------------------------- */
+    :root {
+      --paper:  #FEFAE0;   /* warm cream */
+      --ink:    #171614;   /* near-black */
+      --muted:  #6f6c66;   /* captions, secondary text */
+      --line:   #FAEDCD;   /* hairline dividers */
+      --accent: #D4A373;   /* terracotta, used sparingly */
+      --thumb:  #CCD5AE;   /* sage placeholder for pieces without a photo yet */
+      --thumb-ink: #5b6350; /* placeholder text on --thumb */
+      --space:  clamp(1.25rem, 4vw, 3rem);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { animation: none !important; transition: none !important; }
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Helvetica Neue", Arial, system-ui, sans-serif;
+      font-weight: 400;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { color: inherit; }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* ---- Header / nav ----------------------------------------- */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem var(--space);
+      max-width: 1200px; margin: 0 auto;
+    }
+    .logo {
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav ul {
+      display: flex; flex-wrap: wrap; gap: clamp(0.9rem, 2.2vw, 2rem);
+      list-style: none; margin: 0; padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+      color: var(--muted);
+      padding-bottom: 2px;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    nav a:hover, nav a[aria-current="page"] { color: var(--ink); border-color: var(--ink); }
+
+    /* ---- Section scaffolding ---------------------------------- */
+    section { max-width: 760px; margin: 0 auto; padding: 0 var(--space); }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.2em;
+      font-size: 0.7rem; color: var(--muted);
+      margin: 0 0 1.5rem;
+      padding-top: clamp(2.5rem, 6vw, 4.5rem);
+      border-top: 1px solid var(--line);
+    }
+    section:first-of-type .eyebrow { border-top: none; padding-top: clamp(2rem, 5vw, 3rem); }
+    section p, section li { color: var(--muted); line-height: 1.9; }
+
+    .underway {
+      width: 100%; aspect-ratio: 4 / 3;
+      background: url('images/comission_example_underway.jpeg') center/cover;
+      margin-bottom: 0.75rem;
+    }
+    .underway-caption {
+      font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--muted); margin: 0 0 clamp(2.5rem, 6vw, 4.5rem);
+    }
+
+    .steps { padding-left: 1.25rem; margin: 0 0 clamp(2.5rem, 6vw, 4.5rem); }
+    .steps li { margin-bottom: 0.75rem; }
+
+    .details { margin: 0 0 clamp(2.5rem, 6vw, 4.5rem); }
+    .details dt {
+      text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.7rem;
+      color: var(--ink); font-weight: 700; margin-top: 1rem;
+    }
+    .details dd { margin: 0.25rem 0 0; }
+
+    /* Form download button — same footprint as the shop's .buy button. */
+    .download {
+      display: inline-block; text-align: center;
+      text-decoration: none; text-transform: uppercase;
+      letter-spacing: 0.14em; font-size: 0.7rem;
+      padding: 0.9rem 1.4rem;
+      border: 1px solid var(--ink); color: var(--ink);
+      transition: background 0.2s, color 0.2s;
+      margin-bottom: 1rem;
+    }
+    .download:hover { background: var(--ink); color: var(--paper); }
+
+    .form-block { margin-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+
+    .faq dt {
+      font-weight: 700; color: var(--ink); text-transform: uppercase;
+      letter-spacing: 0.08em; font-size: 0.75rem; margin-top: 1.25rem;
+    }
+    .faq dd { margin: 0.35rem 0 0; }
+    .faq { margin-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+
+    /* ---- Footer ----------------------------------------------- */
+    footer {
+      text-align: center;
+      padding: 2.5rem var(--space) 3rem;
+      border-top: 1px solid var(--line);
+    }
+    footer a {
+      text-decoration: none; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.72rem;
+      margin: 0 0.75rem;
+    }
+    footer a:hover { color: var(--ink); }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="index.html">Wildform Designs</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html#shop">Shop</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="commission.html" aria-current="page">Commission</a></li>
+          <li><a href="archive.html">Archive</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p class="eyebrow">Commissions</p>
+      <p style="margin-bottom:clamp(2.5rem,6vw,4.5rem);">
+        [A short paragraph about the kinds of commissions you take — custom
+        stained glass pieces, the materials you work in, and what makes a
+        good fit for a commission.]
+      </p>
+    </section>
+
+    <section>
+      <p class="eyebrow">How It Works</p>
+      <div class="underway" role="img" aria-label="A commissioned piece underway in the studio"></div>
+      <p class="underway-caption">A piece underway</p>
+      <ol class="steps">
+        <li>Download and fill out the commission form below.</li>
+        <li>Email it to <a href="mailto:wildformdesigns@gmail.com">wildformdesigns@gmail.com</a>, along with any inspiration photos.</li>
+        <li>You'll get a reply with a quote and an estimated timeline.</li>
+        <li>A deposit confirms the booking.</li>
+        <li>The piece goes into production.</li>
+        <li>Once finished, it's ready for delivery or pickup.</li>
+      </ol>
+    </section>
+
+    <section>
+      <p class="eyebrow">Good To Know</p>
+      <dl class="details">
+        <dt>Starting Price</dt>
+        <dd>[Add your starting price or typical price range.]</dd>
+        <dt>Typical Turnaround</dt>
+        <dd>[Add how long a commission usually takes, start to finish.]</dd>
+      </dl>
+    </section>
+
+    <section>
+      <p class="eyebrow">Start A Commission</p>
+      <div class="form-block">
+        <a class="download" href="files/commission-form.docx" download>Download the Commission Form (.docx)</a>
+        <p>Fill it out and email it to <a href="mailto:wildformdesigns@gmail.com">wildformdesigns@gmail.com</a> to get started.</p>
+      </div>
+    </section>
+
+    <section>
+      <p class="eyebrow">FAQ</p>
+      <dl class="faq">
+        <dt>How long does a commission take?</dt>
+        <dd>[Add your typical turnaround time here.]</dd>
+        <dt>Do you require a deposit?</dt>
+        <dd>[Add your deposit policy here.]</dd>
+        <dt>Do you ship, or is it local pickup only?</dt>
+        <dd>[Add your shipping/pickup policy here.]</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.instagram.com/wildform_designs/">Instagram</a>
+    <a href="mailto:wildformdesigns@gmail.com">Email</a>
+    <a href="sms:+447891878376">Text</a>
+  </footer>
+</body>
+</html>
