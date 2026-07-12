@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ==========================================================
+       SEO: EDIT EVERY FIELD BELOW FOR YOUR OWN SITE
+       These are the pieces Shopify/Squarespace do automatically.
+       On GitHub Pages you own them by hand — do them once per page.
+       ========================================================== -->
+  <title>STUDIO NAME — Handmade [Your Craft]</title>
+  <meta name="description" content="One clear sentence describing your studio and what you sell. This shows up under your title in Google, so make it count (aim for 140–160 characters)." />
+  <link rel="canonical" href="https://yourdomain.com/" />
+
+  <!-- Open Graph (controls how the link looks when shared on social) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="STUDIO NAME" />
+  <meta property="og:title" content="STUDIO NAME — Handmade [Your Craft]" />
+  <meta property="og:description" content="One clear sentence describing your studio and what you sell." />
+  <meta property="og:url" content="https://yourdomain.com/" />
+  <meta property="og:image" content="https://yourdomain.com/images/share-image.jpg" />
+
+  <!-- Twitter/X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="STUDIO NAME — Handmade [Your Craft]" />
+  <meta name="twitter:description" content="One clear sentence describing your studio and what you sell." />
+  <meta name="twitter:image" content="https://yourdomain.com/images/share-image.jpg" />
+
+  <!-- Structured data (JSON-LD): tells Google you're a real business.
+       This is the schema that can produce rich results in search. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "STUDIO NAME",
+    "description": "One clear sentence describing your studio and what you sell.",
+    "url": "https://yourdomain.com/",
+    "image": "https://yourdomain.com/images/share-image.jpg",
+    "sameAs": ["https://www.instagram.com/yourhandle/"]
+  }
+  </script>
+
+  <style>
+    /* ---- Design tokens ---------------------------------------- */
+    :root {
+      --paper:  #fbfbf9;   /* gallery off-white, deliberately not cream */
+      --ink:    #171614;   /* near-black */
+      --muted:  #6f6c66;   /* captions, secondary text */
+      --line:   #e4e2dc;   /* hairline dividers */
+      --accent: #3a463f;   /* restrained deep green, used sparingly */
+      --space:  clamp(1.25rem, 4vw, 3rem);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { animation: none !important; transition: none !important; }
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Helvetica Neue", Arial, system-ui, sans-serif;
+      font-weight: 400;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { color: inherit; }
+
+    /* visible focus for keyboard users */
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* ---- Header / nav ----------------------------------------- */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem var(--space);
+      max-width: 1200px; margin: 0 auto;
+    }
+    .logo {
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav ul {
+      display: flex; flex-wrap: wrap; gap: clamp(0.9rem, 2.2vw, 2rem);
+      list-style: none; margin: 0; padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+      color: var(--muted);
+      padding-bottom: 2px;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    nav a:hover { color: var(--ink); border-color: var(--ink); }
+
+    /* ---- Hero ------------------------------------------------- */
+    .hero-img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      /* REPLACE the gradient below with: background: url('images/hero.jpg') center/cover; */
+      background:
+        linear-gradient(135deg, #d9dcd4 0%, #c3c8bf 50%, #aab0a5 100%);
+      display: grid; place-items: center;
+      color: #55564f;
+      font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;
+    }
+
+    .statement {
+      max-width: 760px;
+      margin: clamp(2.5rem, 7vw, 5rem) auto;
+      padding: 0 var(--space);
+      text-align: center;
+    }
+    .statement h1 {
+      font-size: clamp(1.15rem, 2.6vw, 1.6rem);
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 1.5rem;
+    }
+    .statement p {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.8rem;
+      line-height: 1.9;
+      margin: 0;
+    }
+
+    /* ---- Section scaffolding ---------------------------------- */
+    section { max-width: 1200px; margin: 0 auto; padding: 0 var(--space); }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.2em;
+      font-size: 0.7rem; color: var(--muted);
+      margin: 0 0 1.5rem;
+      padding-top: clamp(2.5rem, 6vw, 4.5rem);
+      border-top: 1px solid var(--line);
+    }
+
+    /* ---- Shop grid -------------------------------------------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: clamp(1.25rem, 3vw, 2.5rem);
+      margin-bottom: clamp(2.5rem, 6vw, 4.5rem);
+    }
+    .card { display: flex; flex-direction: column; }
+    .card .thumb {
+      width: 100%; aspect-ratio: 4 / 5;
+      /* REPLACE with: background: url('images/piece-1.jpg') center/cover; */
+      background: #e8e7e1;
+      display: grid; place-items: center;
+      color: #a6a49c; font-size: 0.65rem; letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .card h3 {
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; margin: 1rem 0 0.35rem;
+    }
+    .card .price { color: var(--muted); font-size: 0.8rem; margin: 0 0 0.9rem; }
+
+    /* The buy button. For GitHub Pages, point href at a Stripe Payment Link
+       (Stripe Dashboard → Payment Links). No backend or secret key needed. */
+    .buy {
+      display: inline-block; text-align: center;
+      text-decoration: none; text-transform: uppercase;
+      letter-spacing: 0.14em; font-size: 0.7rem;
+      padding: 0.7rem 1rem;
+      border: 1px solid var(--ink); color: var(--ink);
+      transition: background 0.2s, color 0.2s;
+      margin-top: auto;
+    }
+    .buy:hover { background: var(--ink); color: var(--paper); }
+
+    /* ---- Email signup ----------------------------------------- */
+    .signup {
+      text-align: center;
+      padding: clamp(2.5rem, 6vw, 4.5rem) var(--space);
+      border-top: 1px solid var(--line);
+      max-width: 560px; margin: 0 auto;
+    }
+    .signup p {
+      text-transform: uppercase; letter-spacing: 0.08em;
+      font-size: 0.8rem; color: var(--muted); line-height: 1.8;
+      margin: 0 0 1.5rem;
+    }
+    /* Static sites can't process forms alone — point action at a free
+       form service like Formspree, then it just works. */
+    .signup form { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; }
+    .signup input {
+      flex: 1 1 240px; max-width: 320px;
+      padding: 0.75rem; border: 1px solid var(--line);
+      background: #fff; font: inherit;
+    }
+    .signup button {
+      padding: 0.75rem 1.4rem; border: 1px solid var(--ink);
+      background: var(--ink); color: var(--paper);
+      text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.7rem;
+      cursor: pointer;
+    }
+
+    /* ---- Footer ----------------------------------------------- */
+    footer {
+      text-align: center;
+      padding: 2.5rem var(--space) 3rem;
+      border-top: 1px solid var(--line);
+    }
+    footer a {
+      text-decoration: none; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.72rem;
+      margin: 0 0.75rem;
+    }
+    footer a:hover { color: var(--ink); }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="/">Studio Name</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="commission.html">Commission</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero image: swap the CSS gradient for your own photo -->
+    <div class="hero-img" role="img" aria-label="Studio hero image">Replace with hero image</div>
+
+    <div class="statement">
+      <h1>A one- or two-line statement about who you are and what you make — bold, plain, and specific.</h1>
+      <p>New work is released in small batches through the year. No two pieces are alike. Join the list for updates.</p>
+    </div>
+
+    <!-- ================= SHOP ================= -->
+    <section id="shop">
+      <p class="eyebrow">Available Work</p>
+      <div class="grid">
+
+        <article class="card">
+          <div class="thumb">Piece image</div>
+          <h3>Piece Title One</h3>
+          <p class="price">$180</p>
+          <!-- Replace href with your Stripe Payment Link URL -->
+          <a class="buy" href="https://buy.stripe.com/your-payment-link">Buy</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Piece image</div>
+          <h3>Piece Title Two</h3>
+          <p class="price">$220</p>
+          <a class="buy" href="https://buy.stripe.com/your-payment-link">Buy</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Piece image</div>
+          <h3>Piece Title Three</h3>
+          <p class="price">$160</p>
+          <a class="buy" href="https://buy.stripe.com/your-payment-link">Buy</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about">
+      <p class="eyebrow">About</p>
+      <p style="max-width:640px;color:var(--muted);line-height:1.9;margin-bottom:clamp(2.5rem,6vw,4.5rem);">
+        A short paragraph about your practice, your materials, and how you work. Keep it plain and
+        specific — this is also good for SEO because it puts real, descriptive words about your craft
+        on the page for Google to read.
+      </p>
+    </section>
+
+    <!-- ================= EMAIL SIGNUP ================= -->
+    <div class="signup" id="contact">
+      <p>Join the email list for new releases</p>
+      <!-- Point action at a free form service (e.g. Formspree) so a static
+           site can actually collect submissions. -->
+      <form action="https://formspree.io/f/your-form-id" method="POST">
+        <input type="email" name="email" placeholder="Email address" required aria-label="Email address" />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <a href="https://www.instagram.com/yourhandle/">Instagram</a>
+    <a href="mailto:hello@yourdomain.com">Email</a>
+  </footer>
+</body>
+</html>
